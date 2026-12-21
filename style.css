@@ -1,0 +1,139 @@
+
+/* 1. Global Box Sizing & Reset */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #4A0F1A;
+    background-color: #F7F1E3;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2. Header Layout */
+.header {
+    background-color: #2B1418;
+    color: #E8C766;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+.name {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: #C9A227;
+}
+
+/* 3. Main Container Layout */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 2rem auto;
+    flex: 1; /* Pushes footer to the bottom */
+}
+
+/* 4. About Section */
+.about-me-section {
+    background-color: #F7F1E3;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.about-section h2,
+.projects-section h2 {
+    margin-bottom: 1rem;
+    color: #4A0F1A;
+    border-bottom: 2px solid #F7F1E3;
+    padding-bottom: 0.3rem;
+}
+
+/* 5. Projects Section with Flexbox Grid */
+.projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem; /* Spacing between cards */
+    justify-content: center;
+}
+
+.project-card {
+    background-color: #F7F1E3;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 1rem;
+    flex: 1 1 280px;
+    /* Flexible card width with wrapping on small screens */
+    max-width: 320px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 0.8rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    color: #7A1E2C;
+    margin-bottom: 0.4rem;
+}
+
+.card-desc {
+    font-size: 0.95rem;
+    color: #7A1E2C;
+}
+
+/* 6. Footer Layout */
+.footer {
+    background-color: #2B1418;
+    color: #F7F1E3;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.link-btn {
+    display: inline-block;
+    color: #C9A227;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #C9A227;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.link-btn:hover {
+    background-color: #E8C766;
+    color: #2B1418;
+}
